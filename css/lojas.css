@@ -1,0 +1,153 @@
+*{
+    margin: 0px;
+}
+
+a{
+    color: transparent;
+}
+
+header{
+    width: 100%;
+    height: 150px;
+
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr 1fr 1fr ;
+}
+
+.icone{
+    margin: 20px 0px 0px 20px;
+    width: 120px;
+
+    transition: all 0.5s;
+}
+
+.icone:hover{
+    transform: scale(1.2);
+}
+
+.menu{
+    width: 100%;
+    height: 50px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 2fr 1fr;
+}
+
+.opçaoMenu1{
+    margin-top: 50px;
+
+    color: black;
+    font-family: cursive;
+    font-size: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opçaoMenu{
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.busca{
+    width: 200px;
+    height: 30px;
+    
+    background-color: rgba(216, 198, 198, 0.788);
+    border-radius: 5px;
+    border: 1px solid rgba(216, 198, 198, 0.788);
+
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+
+    margin: 0px 20px;
+    padding: 0px 10px;
+}
+
+.busca1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+h1{
+    width: 1000px;
+    height: 70px;
+    padding: 30px 60px 0px 60px;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+.gradient{
+    background-image: linear-gradient(#76F7BF, #357DED);
+    background-clip: text;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.busca2{
+    width: 400px;
+    height: 60px;
+    
+    background-color: rgba(230, 230, 230, 0.342);
+    border-radius: 15px;
+    border: 1px solid rgba(230, 230, 230, 0.342);
+
+    color: black;
+    font-family: cursive;
+    font-size: 18px;
+
+    margin: 50px 40px 25px 40px;
+    padding: 0px 10px;
+}
+
+.lista{
+    width: 200px;
+    height: 50px;
+    margin: auto;
+
+    color: gray;
+    font-family: cursive;
+    font-size: 15px;
+}
+
+
+.informaçao{
+    width: 100%;
+    height: 650px;
+
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+.localizaçao{
+    margin: auto;
+    width: 1300px;
+    height: 600px;
+    background-color: rgba(230, 230, 230, 0.342);
+}
+
+.localizaçao1{
+    margin: 240px 0px 0px 50%;
+}
+
+.texto{
+    color: black;
+    font-family: cursive;
+    font-size: 18px;
+    margin: 0px 0px 280px 36%;
+}

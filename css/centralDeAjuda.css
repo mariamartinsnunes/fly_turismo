@@ -1,0 +1,284 @@
+*{
+    margin: 5px;
+}
+
+.fundo{
+    width: 100%;
+    height: 900px;
+
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,.5)), url(../imagens/imagens2/fundo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.telefone{
+    width: 100%;
+    height: 50px;
+
+    display: grid;
+    grid-template-columns: 10fr 1fr 10fr 1fr 2fr;
+}
+
+.numero{
+    margin: 15px 10px 20px 0px;
+
+    color: white;
+    font-family: cursive;
+    font-size: 12px;
+    text-align: left;
+}
+
+.fones{
+    margin: 10px 0px 10px 10px;
+}
+
+.ajuda{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    transition: all 0.5s;
+}
+
+.ajuda:hover {
+    transform: scale(1.2);
+}
+
+.iconeAjuda{
+    margin: 10px 0px 0px 0px;
+}
+
+.opçaoAjuda{
+    color: white;
+    font-family: cursive;
+    text-align: center;
+    font-size: 12px;
+    margin: 20px 50px 50px 0px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+    border-radius: 20px;
+
+    width: 140px;
+    height: 20px;
+}
+
+.menu{
+    margin: auto;
+    width: 100%;
+    height: 150px;
+
+    border-bottom: 1px solid white;
+    padding: 20px 0px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 2fr 2fr 2fr 2fr 2fr 2fr 2fr 3fr;
+}
+
+.espaço1{
+    width: 10px;
+}
+
+.icone img{
+    margin: 0px 35px 0px 35px;
+    transition: all 0.5s;
+}
+
+.icone:hover img{
+    transform: scale(1.2);
+}
+
+.cadastro{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+
+    transition: all 0.5s;
+}
+
+.cadastro:hover {
+    transform: scale(1.2);
+}
+
+.iconeCadastro {
+    margin: 45px 0px 0px 50px;
+}
+
+.opçaoMenuCadastro{
+    color: white;
+    font-family: cursive;
+    text-align: center;
+    margin: 0px 50px 50px 0px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+    border-radius: 20px;
+
+    width: 120px;
+    height: 25px;
+}
+
+.opçaoMenuCadastro1{
+    color: white;
+    font-family: cursive;
+    text-align: center;
+    margin: 55px 50px 50px 0px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+    border-radius: 20px;
+
+    width: 120px;
+    height: 25px;
+}
+
+.opçaoMenu{
+    width: 100px;
+    margin: 10px 30px;
+    
+    transition: all 0.5s;
+}
+
+.opçaoMenu:hover{
+    transform: scale(1.2);
+}
+
+
+
+.central{
+    width: 100%;
+    height: 300px;
+}
+
+.centralAjuda{
+    padding: 10px 70px 50px 70px;
+
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.centralAjuda1{
+    padding: 10px 150px;
+
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.busca{
+    width: 400px;
+    height: 60px;
+    
+    background-color: rgba(216, 198, 198, 0.788);
+    border-radius: 15px;
+    border: 1px solid rgba(216, 198, 198, 0.788);
+
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+
+    margin: 0px 20px;
+    padding: 0px 10px;
+}
+
+.botao{
+    width: 100px;
+    height: 60px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+    border-radius: 15px;
+    border: 0px solid rgba(216, 198, 198, 0.788);
+
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+    padding: auto;
+
+    transition: all 0.5s;
+}
+
+.botao:hover{
+    transform: scale(1.1);
+}
+
+.pesquisa{
+    margin: 10px 150px;
+}
+
+
+.informaçoes{
+    width: 100%;
+    height: 700px;
+    margin: 0px;
+
+    background-color: white;
+    border-radius: 20px 20px 0px 0px;
+    border-bottom: 1px solid black;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.topicos{
+    width: 85%;
+    height: 300px;
+}
+
+h3{
+    width: 100%;
+    height: 40px;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin: 60px 40px; 
+}
+
+.questoes{
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+
+    width: 90%;
+    height: 120px;
+
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 10px 5px 5px 5px rgba(0,0,0,.5);
+
+    margin: 10px 40px;
+    transition: all 0.5s;
+}
+
+.texto{
+    color: gray;
+    font-family: cursive;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.questoes:hover{
+    transform: scale(0.9);
+}
+
+.rodape{
+    width: 100%;
+    height: 150px;
+    margin: 0px;
+
+    background-color: white;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.app{
+    margin: auto;
+}
+
+.lugar{
+    padding: 5px;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+a{
+    color: transparent;
+}

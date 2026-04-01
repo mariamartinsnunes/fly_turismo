@@ -1,0 +1,188 @@
+*{
+    margin: 0px;
+}
+
+a{
+    color: transparent;
+}
+
+header{
+    width: 100%;
+    height: 150px;
+
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr 1fr 1fr ;
+}
+
+.icone{
+    margin: 20px 0px 0px 20px;
+    width: 120px;
+
+    transition: all 0.5s;
+}
+
+.icone:hover{
+    transform: scale(1.2);
+}
+
+.menu{
+    width: 100%;
+    height: 50px;
+
+    background-image: linear-gradient(#76F7BF, #357DED);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 2fr 1fr;
+}
+
+.opçaoMenu1{
+    margin-top: 50px;
+
+    color: black;
+    font-family: cursive;
+    font-size: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opçaoMenu{
+    color: white;
+    font-size: 20px;
+    font-family: cursive;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.busca{
+    width: 200px;
+    height: 30px;
+    
+    background-color: rgba(216, 198, 198, 0.788);
+    border-radius: 5px;
+    border: 1px solid rgba(216, 198, 198, 0.788);
+
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+
+    margin: 0px 20px;
+    padding: 0px 10px;
+}
+
+.busca1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    width: 1200px;
+    height: 70px;
+    padding: 30px 60px 0px 60px;
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+.gradient{
+    background-image: linear-gradient(#76F7BF, #357DED);
+    background-clip: text;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.informaçao{
+    width: 100%;
+    height: 650px;
+    margin: 0px;
+
+    background-color: white;
+    border-radius: 30px 30px 0px 0px;
+
+    display: grid;
+    grid-row: 1fr 2fr 2fr 1fr;
+}
+
+.beneficios{
+    width: 100%;
+    height: 300px;
+
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 2fr 1fr;
+}
+
+.beneficio{
+    width: 400px;
+    height: 300px;
+
+    border-radius: 10px;
+
+    display: grid;
+    grid-template-rows: 3fr 1fr;
+}
+
+.texto{
+    background-image: linear-gradient(#76F7BF, #357DED);
+    border-radius: 0px 0px 10px 10px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+h3{
+    padding: 2px 10px 0px 10px;
+    font-family: cursive;
+    font-size: 20px;
+    color: white;
+}
+
+img{
+    border-radius: 10px 10px 0px 0px;
+}
+
+.preço{
+    font-size: 20px;
+    color: white;
+}
+
+.data{
+    padding: 0px 10px;
+    color: white;
+    font-family: cursive;
+}
+
+.botao{
+    margin-top: 20px;
+
+    width: 80px;
+    height: 30px;
+
+    border: 1px solid white;
+    border-radius: 10px;
+
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    -webkit-transition: box-shadow 300ms ease-in-out, color 300ms ease-in-out;
+    transition: box-shadow 300ms ease-in-out, color 300ms ease-in-out;
+
+    transition: all 0.5s;
+}
+
+.botao:hover{
+    transform: scale(0.9);
+    box-shadow: 0 0 40px 40px white inset;
+    color: black;
+}
